@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - YouTube Clon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="login-page">
+    <div class="login-container">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" alt="YouTube Logo" class="login-logo">
+        <h1 id="login-title">Iniciar Sesión</h1>
+        
+        <form id="login-form">
+            <input type="text" id="username" placeholder="Nombre de usuario" required>
+            <input type="password" id="password" placeholder="Contraseña" required>
+            <p id="error-message" class="error-message"></p>
+            <button type="submit" id="login-button">Iniciar Sesión</button>
+        </form>
+
+        <p class="toggle-form-text">
+            ¿No tienes cuenta? <span id="show-signup">Crea una.</span>
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

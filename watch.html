@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clon</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="watch-page">
+    <header class="header" id="main-header">
+        <!-- El header se genera con JS -->
+    </header>
+
+    <main class="watch-layout">
+        <div class="video-player-section">
+            <div class="video-player-container" id="video-player-container">
+                 <div class="fake-player">
+                    <img id="video-thumbnail" src="" alt="Video Thumbnail">
+                 </div>
+            </div>
+
+            <h1 class="video-title" id="video-title">Cargando...</h1>
+            <div class="video-primary-info">
+                <div class="video-channel-info">
+                    <img id="channel-avatar" src="" alt="avatar" class="channel-avatar">
+                    <div>
+                        <p class="channel-name" id="channel-name">Canal</p>
+                        <p class="channel-subs" id="channel-subs">... suscriptores</p>
+                    </div>
+                    <button class="subscribe-button" id="subscribe-button">Suscribirme</button>
+                </div>
+                <div class="video-actions">
+                    <button class="action-button" id="like-button">
+                        <i class="material-icons">thumb_up</i>
+                        <span id="like-count">0</span>
+                    </button>
+                    <button class="action-button" id="dislike-button">
+                        <i class="material-icons">thumb_down</i>
+                    </button>
+                    <button class="action-button" id="share-button">
+                        <i class="material-icons">share</i>
+                        <span>Compartir</span>
+                    </button>
+                    <button class="action-button" id="download-button">
+                        <i class="material-icons">download</i>
+                        <span>Descargar</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-description-box">
+                <p id="video-stats"><strong>...</strong></p>
+                <p id="video-description">Cargando...</p>
+            </div>
+
+            <div class="comments-section">
+                <h3 id="comment-count">... Comentarios</h3>
+                <div class="add-comment" id="add-comment-box">
+                    <!-- Se genera con JS basado en el estado de login -->
+                </div>
+                <div class="comment-list" id="comment-list">
+                    <!-- Los comentarios se insertarán aquí -->
+                </div>
+            </div>
+        </div>
+
+        <div class="recommended-videos-section" id="recommended-videos-grid">
+             <!-- Los videos recomendados se insertarán aquí -->
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
